@@ -133,6 +133,13 @@ Postman and Open Collection request collections.
 - [Mediastack News API](https://apis.io/collections/mediastack/postman-mediastack-news-api/)
 - [Mediastack News Sources API](https://apis.io/collections/mediastack/postman-mediastack-sources-api/)
 
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Mediastack News Api Phrasing Overlay](https://apis.io/overlays/mediastack/mediastack-news-api-phrasing-overlay/)
+- [Mediastack Sources Api Phrasing Overlay](https://apis.io/overlays/mediastack/mediastack-sources-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -147,11 +154,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Mediastack Authentication](https://apis.io/security/mediastack/mediastack-authentication/)
 - [Mediastack Domain Security](https://apis.io/security/mediastack/mediastack-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Mediastack Plans Pricing](https://apis.io/plans/mediastack/mediastack-plans-pricing/)
+- [Mediastack Price Estimates](https://apis.io/plans/mediastack/mediastack-price-estimates/)
 
 #### Rate limits (1)
 
@@ -174,21 +182,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://mediastack.com/contact)
 - [Terms of service](https://mediastack.com/terms)
 - [Privacy policy](https://mediastack.com/privacy)
+- [GitHub](https://github.com/apilayer/)
+- [Status](https://status.mediastack.com/)
 
 ## API Evangelist rating
 
-**Kin Score 51.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 63.9 |
+| Contract quality | 70.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 56.0 |
-| Access clarity | 52.6 |
+| Access clarity | 80.9 |
 
-**Agent readiness 29.5** — agent-ready
+**Agent readiness 35.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -198,7 +208,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -213,8 +223,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mediastack/](https://apis.io/providers/mediastack/).
 
